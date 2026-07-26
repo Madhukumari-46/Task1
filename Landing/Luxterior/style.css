@@ -1,0 +1,569 @@
+/* ---------- Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button, input {
+  font: inherit;
+  background: none;
+  border: none;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.page-body {
+  width: 100vw;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ---------- Hero Section ---------- */
+.hero-section {
+  width: 100vw;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+.hero-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.hero-bg-layer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-box-container {
+  width: 28%;
+  height: 90%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.hero-box {
+  width: 120px;
+  height: 120px;
+  border: 2px solid #52525b;
+}
+
+.hero-image {
+  position: absolute;
+  top: 80px;
+  right: 120px;
+  width: 70%;
+  height: 75%;
+  background-image: url('https://plus.unsplash.com/premium_photo-1670360414483-64e6d9ba9038?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content-layer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.navbar {
+  height: 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10vw;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #1f2937;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 2vw;
+}
+
+.hero-mid {
+  height: 55%;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-right: 6vw;
+}
+
+.hero-text-box {
+  background-color: #a1a1aa;
+  width: 35%;
+  min-height: 80%;
+  height: fit-content;
+  padding: 2vw 5vw;
+  color: #fff;
+}
+
+.hero-title {
+  font-weight: 700;
+  font-size: 2.2vw;
+  margin-bottom: 0.5rem;
+}
+
+.hero-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  color: #e4e4e7;
+}
+
+.pagination-line {
+  width: 2px;
+  height: 72px;
+  background-color: #e4e4e7;
+}
+
+.hero-scroll-row {
+  width: 100%;
+  height: 25%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding-right: 7vw;
+}
+
+.hero-scroll-btn {
+  width: 100px;
+  height: 100px;
+  background-color: #a1a1aa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+}
+
+.scroll-icon {
+  font-size: 1.875rem;
+}
+
+/* ---------- Benefits Section ---------- */
+.benefits-section {
+  width: 100%;
+  height: 45%;
+  padding: 2.5rem;
+}
+
+.benefits-header {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  margin-bottom: 2.5rem;
+  margin-left: 7.5rem;
+}
+
+.benefits-header-line {
+  width: 10%;
+  height: 0.5rem;
+  background-color: #4b5563;
+}
+
+.benefits-title {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.benefits-list {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+}
+
+.benefit-item {
+  width: 25%;
+  display: flex;
+  gap: 2.5rem;
+}
+
+.benefit-icon {
+  font-size: 1.5rem;
+}
+
+.benefit-title {
+  margin-bottom: 1.25rem;
+  font-weight: 700;
+}
+
+/* ---------- Experience Section ---------- */
+.experience-section {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  padding: 2.5rem;
+}
+
+.experience-image {
+  height: 100%;
+  width: 33.3333%;
+  background-image: url('https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.experience-content {
+  height: 100%;
+  width: 50%;
+  padding: 2.5rem;
+}
+
+.experience-title {
+  font-weight: 800;
+  font-size: 1.875rem;
+  width: 50%;
+  margin-bottom: 0.5rem;
+}
+
+.experience-title--sub {
+  width: 40%;
+  margin-bottom: 1.25rem;
+}
+
+.experience-desc {
+  font-size: 0.875rem;
+  margin-bottom: 2.5rem;
+}
+
+.experience-stats {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.stat-number {
+  font-weight: 800;
+  font-size: 1.875rem;
+  color: #4b5563;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  width: 50%;
+}
+
+.experience-btn {
+  padding: 0.75rem;
+  background-color: #fff;
+  border: 2px solid #000;
+  margin-top: 2.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+/* ---------- Process Section ---------- */
+.process-section {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10%;
+  padding: 2.5rem;
+}
+
+.process-content {
+  width: 33.3333%;
+  height: fit-content;
+}
+
+.process-title {
+  font-weight: 700;
+  font-size: 1.875rem;
+  width: 85%;
+  margin-bottom: 2.5rem;
+}
+
+.process-steps {
+  width: 100%;
+  height: 100%;
+}
+
+.process-step {
+  position: relative;
+  height: fit-content;
+  width: 100%;
+  border-left: 2px solid #000;
+  padding: 0 2.5rem 2.5rem;
+}
+
+.process-step--short {
+  height: 33.3333%;
+}
+
+.process-step--last {
+  padding-bottom: 0;
+}
+
+.process-step-number {
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 9999px;
+  background-color: #4b5563;
+  position: absolute;
+  top: 0.75rem;
+  left: 0;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-weight: 700;
+}
+
+.process-step-title {
+  font-weight: 700;
+}
+
+.process-image {
+  height: 100%;
+  width: 33.3333%;
+  background-image: url('https://images.unsplash.com/photo-1606744837616-56c9a5c6a6eb?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ---------- Testimonials Section ---------- */
+.testimonials-section {
+  height: 100%;
+  width: 100%;
+  padding: 0 7.5rem;
+  position: relative;
+}
+
+.testimonials-title {
+  font-size: 1.875rem;
+  margin: 2.5rem 0;
+  width: 25%;
+  font-weight: 800;
+}
+
+.testimonials-list {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.testimonial-card {
+  background-color: #374151;
+  height: fit-content;
+  width: 50%;
+  color: #fff;
+  padding: 2.5rem;
+}
+
+.testimonial-icon {
+  font-size: 2.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.testimonial-quote {
+  font-weight: 700;
+}
+
+.testimonial-text {
+  color: #ffffffcb;
+}
+
+.testimonial-author-row {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.testimonial-avatar {
+  height: 30px;
+  width: 30px;
+  border-radius: 9999px;
+  display: inline-block;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.testimonial-avatar--1 {
+  background-image: url('https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+}
+
+.testimonial-avatar--2 {
+  background-image: url('https://plus.unsplash.com/premium_photo-1683121366070-5ceb7e007a97?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+}
+
+.testimonial-author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-author-name {
+  font-weight: 500;
+}
+
+.newsletter {
+  min-height: 50%;
+  max-height: 55%;
+  position: absolute;
+  left: 50%;
+  top: 75%;
+  transform: translateX(-50%);
+  width: 100%;
+  padding-top: 1.25rem;
+  text-align: center;
+}
+
+.newsletter-title {
+  font-weight: 800;
+  width: 50%;
+  font-size: 1.5rem;
+  margin: 0 auto;
+}
+
+.newsletter-title--sub {
+  width: 25%;
+  margin-bottom: 0.5rem;
+}
+
+.newsletter-desc {
+  width: 50%;
+  margin: 0 auto;
+}
+
+.newsletter-form {
+  width: 50%;
+  height: fit-content;
+  background-color: #fff;
+  margin: 1.25rem auto 0;
+  padding: 0.5rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  justify-content: center;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+.newsletter-input {
+  height: 100%;
+  width: 100%;
+  border: 0;
+  outline: 0;
+}
+
+.newsletter-btn {
+  color: #fff;
+  background-color: #4b5563;
+  padding: 0.75rem 1.5rem;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  height: 65%;
+  width: 100%;
+  padding: 2.5rem 5rem;
+  padding-top: 5rem;
+  display: flex;
+  gap: 12.5rem;
+  background-color: #374151;
+  color: #fff;
+}
+
+.footer-brand {
+  width: 20%;
+  height: 100%;
+}
+
+.footer-logo-icon {
+  font-size: 4.5rem;
+}
+
+.footer-tagline {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 13.75rem;
+}
+
+.footer-copyright {
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+
+.footer-main {
+  height: 100%;
+}
+
+.footer-believe-title {
+  font-weight: 500;
+  font-size: 0.875rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer-quote {
+  font-size: 0.875rem;
+}
+
+.footer-quote-text {
+  font-family: cursive;
+}
+
+.footer-columns {
+  height: 75%;
+  width: 100%;
+  display: flex;
+  gap: 3.75rem;
+  margin-top: 2.5rem;
+}
+
+.footer-col-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3.75rem;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-col-title {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.footer-link {
+  display: block;
+}
+
+.footer-legal-link {
+  font-weight: 700;
+  /* text-decoration: underline; */
+}
+
+/* ---------- Responsive ---------- */
+@media (min-width: 1024px) {
+  .navbar {
+    font-size: 1.2vw;
+  }
+}
